@@ -1,0 +1,17 @@
+{
+  "format": "relcrm-lite",
+  "version": 1,
+  "data": {
+    "contacts": [
+      {"id":"c-an","name":"Chị An (mẫu)","role":"Cả hai","phone":"","note":"Đang bán nhà ở Mỹ An và tìm căn nhỏ hơn."},
+      {"id":"c-binh","name":"Anh Bình (mẫu)","role":"Đầu khách","phone":"","note":"Tìm nhà ở Mỹ An, ngân sách tối đa 9 tỷ. Ưu tiên xem sau giờ làm."}
+    ],
+    "properties": [
+      {"id":"p-myan","name":"Nhà mẫu Mỹ An","area":"Mỹ An, Đà Nẵng","price":"8.8","owner":"c-an"}
+    ],
+    "tasks": [
+      {"id":"t-an","name":"Xác nhận với chủ khung giờ mở cửa","contact":"c-an","date":"2027-01-08","status":"Hoàn tất"},
+      {"id":"t-binh","name":"Gọi lại để thống nhất giờ xem nhà","contact":"c-binh","date":"2027-01-09","status":"Cần làm"}
+    ]
+  }
+}
