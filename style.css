@@ -1,0 +1,15 @@
+:root{font:16px/1.5 system-ui,sans-serif;color:#172c35;background:#f4f6f2;--accent:#08615a;--line:#d4ded6}
+*{box-sizing:border-box}body{margin:0}.frame{max-width:1080px;margin:auto;padding:0 24px}
+header{background:#103d3d;color:white}.brand{display:flex;align-items:center;justify-content:space-between;height:72px}.brand b{font-size:26px;letter-spacing:-1px}.brand span{font-weight:400;color:#b6dbc6}.brand small{color:#dbece3}
+.summary{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:32px 0}
+.metric,.panel{border:1px solid var(--line);border-radius:16px;background:#fff}.metric{padding:16px 20px}.metric strong{display:block;font-size:30px}.metric span{color:#53655c}
+nav,.bar,.actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}nav{margin-bottom:12px}
+button{font:inherit;font-weight:600;cursor:pointer;border:1px solid transparent;border-radius:9px;padding:8px 14px;background:var(--accent);color:#fff}
+nav button,.secondary{background:transparent;color:#385048}nav button[aria-current="page"]{color:#fff;background:#264e47}
+:focus-visible{outline:3px solid #df951a;outline-offset:2px}
+.panel{padding:24px}.bar{justify-content:space-between;margin-bottom:16px}h1,h2{font-size:24px;margin:0}input,select,textarea{font:inherit;color:inherit;padding:8px 10px;border:1px solid #9dada5;border-radius:7px;width:100%;background:white}#search{max-width:380px;margin-bottom:16px}
+#records{overflow:auto}table{width:100%;border-collapse:collapse;text-align:left}th,td{border-bottom:1px solid var(--line);padding:12px 8px;vertical-align:top}th{font-size:13px;color:#52685e;background:#f3f7f3}td{overflow-wrap:anywhere}.edit{padding:4px 9px;color:var(--accent);background:#e7f3ec}.empty{padding:24px 0;color:#586b60}
+dialog{border:1px solid var(--line);border-radius:16px;padding:24px;max-width:calc(100% - 32px);width:440px;max-height:90vh}dialog::backdrop{background:#0d2c2aa8}label{display:grid;gap:3px;margin:12px 0}textarea{resize:vertical}.actions{justify-content:flex-end;margin-top:20px}#notice{color:#375745}#notice.error{color:#a92828}
+@media(max-width:600px){.frame{padding:0 12px}.summary{gap:6px;margin:16px 0}.metric{padding:10px;font-size:13px}.metric strong{font-size:23px}.panel{padding:14px}td,th{min-width:88px}.bar h1{font-size:20px}nav button{padding:7px 10px}}
+
+.file-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.file-actions button{border-color:var(--line)}
