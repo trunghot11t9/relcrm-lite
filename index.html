@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>RELCRM Lite · Sổ môi giới</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="storage.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+<header><div class="frame brand"><b>RELCRM <span>Lite</span></b><small>Sổ môi giới</small></div></header>
+<main class="frame">
+  <section class="summary" aria-label="Tổng quan"></section>
+  <nav aria-label="Phân hệ"></nav>
+  <section class="panel">
+    <div class="bar"><h1></h1><button id="create"></button></div>
+    <input id="search" type="search" aria-label="Tìm trong danh sách" placeholder="Tìm trong danh sách…">
+    <div id="records"></div>
+  </section>
+  <div class="file-actions"><button class="secondary" id="backup">Sao lưu JSON</button><button class="secondary" id="restore">Khôi phục từ tệp</button><input hidden id="backupFile" type="file" accept=".json,application/json"></div>
+  <p id="notice" role="status"></p>
+</main>
+<dialog><form id="editor"><h2></h2><div id="fields"></div><div class="actions"><button type="button" class="secondary" id="cancel">Hủy</button><button type="submit">Lưu</button></div></form></dialog>
+</body>
+</html>
